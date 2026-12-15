@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Knock at No. 9</title>
     <sparkle:bundleIdentifier>games.apartment.knockatno9</sparkle:bundleIdentifier>
     <item>
-      <title>Knock at No. 9 1.0 (24)</title>
-      <pubDate>Mon, 14 Dec 2026 03:15:37 GMT</pubDate>
-      <sparkle:version>24</sparkle:version>
+      <title>Knock at No. 9 1.0 (25)</title>
+      <pubDate>Tue, 15 Dec 2026 01:28:40 GMT</pubDate>
+      <sparkle:version>25</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://jclarke.github.io/knock-at-no-9/downloads/Knock-at-No-9-Mac-1.0-24.zip" length="77680541" type="application/octet-stream" sparkle:edSignature="tlt/b2BR3y6lp5cB57E8aLq3wFDUTJuL3xFkNaRzH7P+NJKruIbFWHxCm2r6y1kD1cq5NWuL6M28VxQ7a67dCA=="></enclosure>
+      <enclosure url="https://jclarke.github.io/knock-at-no-9/downloads/Knock-at-No-9-Mac-1.0-25.zip" length="77685655" type="application/octet-stream" sparkle:edSignature="Hi6KHdnPmK8OIvt7cLKzk8jUObXDwswtM0sPXvjtSs3xylPHOuP4ELW+7XNR3ZduRylPfOlWEC6vqKA1wLQJBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dh6y1g4qAgNHmXXBpz4dyAlochfADrOY4v+l6ks2DuaTQNVPyzMWDhIbAm2HwhjPiDR3BleogPYWS9OZnhV+CQ==
+edSignature: 5D4+nBvaG/wO7qLi+cijclT7/tr4b2ImJaK2IJjQRvY0E4IgdThXjuvfqKKNdDCw7E5BfIp/+yfaGq4nKzdBBA==
 length: 1110
 -->
